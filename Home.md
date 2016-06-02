@@ -8,5 +8,9 @@ The script [**ck-maintain**](https://github.com/eawag-rdm/eaw-ckan-tools/blob/ma
 
 # Database backup
 
-We run a cron job
+We run [**ck-bak-db**](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-bak-db) as a 3-hourly cron-job.
+    # dumps the ckan database
+    MAILTO=admin1@eawag.ch,admin2@eawag.ch
+    0 */3 * * * root /home/ckan/bin/ck-bak-db |/usr/bin/logger
+
 
