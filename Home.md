@@ -14,4 +14,4 @@ We run [**ck-bak-db**](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/c
     MAILTO=admin1@eawag.ch,admin2@eawag.ch
     0 */3 * * * root /home/ckan/bin/ck-bak-db |/usr/bin/logger
 
-
+The database is dumped using pg_dump to a [specific location](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-bak-db#L18), currently on the same server (should go elsewhere).
