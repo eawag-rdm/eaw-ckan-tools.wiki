@@ -22,4 +22,4 @@ Errors (output to `stderr`) trigger emails to the admins (standard behaviour) an
 
 # Synchronization
 
-[ck-sync](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-sync) is being used from the development-machine to synchronize the database as well as the resources from the production-server to the local machine.
+[**ck-sync**](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-sync) is being used from the development-machine to synchronize the database as well as the resources from the production-server to the local machine.
