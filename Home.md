@@ -1,3 +1,8 @@
 # Maintenance mode
 
-Realized through the [Nginx configuration](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ckan_default). Depending on existence of the file [`/etc/nginx/sites-available/maintenance.html`](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/maintenance.html), the server will return status code 503 with `maintenance.html`.
+Realized through the [Nginx configuration](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ckan_default). Depending on existence of the file [`/etc/nginx/sites-available/maintenance.html`](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/maintenance.html), the server will return status code 503 with `maintenance.html`. The Nging configuration contins a clause that will retain access for one specific remote address (developer-machine).
+
+It appears that `maintenance.html` can not contain links. Instead all content has to be inlined (else redirection gets out of hand somehow).
+
+The script [ck-maintain](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-maintain) switches maintenance mode on and off.
+
