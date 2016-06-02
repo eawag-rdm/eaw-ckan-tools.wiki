@@ -4,5 +4,9 @@ Realized through the [Nginx configuration](https://github.com/eawag-rdm/eaw-ckan
 
 It appears that `maintenance.html` can not contain links. Instead all content has to be inlined (else redirection gets out of hand somehow).
 
-The script [ck-maintain](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-maintain) switches maintenance mode on and off.
+The script [**ck-maintain**](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-maintain) switches maintenance mode on and off.
+
+# Database backup
+
+We run a cron job
 
