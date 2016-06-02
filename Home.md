@@ -18,4 +18,4 @@ The database is dumped using pg_dump to a [specific location](https://github.com
 
 A reverse incrementlal backup is realized by using [rdiff-backup](http://www.nongnu.org/rdiff-backup/) on a directory that contains the dumpfile.
 
-Errors (output to `stderr`) trigger emails to the admins (standard behaviour) and normal operation is logged to `/var/log/user.log throug `logger`.
+Errors (output to `stderr`) trigger emails to the admins (standard behaviour) and normal operation is logged to `/var/log/user.log` through `logger`.
