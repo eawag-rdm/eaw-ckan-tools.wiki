@@ -14,4 +14,8 @@ We run [**ck-bak-db**](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/c
     MAILTO=admin1@eawag.ch,admin2@eawag.ch
     0 */3 * * * root /home/ckan/bin/ck-bak-db |/usr/bin/logger
 
-The database is dumped using pg_dump to a [specific location](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-bak-db#L18), currently on the same server (should go elsewhere).
+The database is dumped using pg_dump to a [specific location](https://github.com/eawag-rdm/eaw-ckan-tools/blob/master/ck-bak-db#L17-L18), currently on the same server (should go elsewhere).
+
+A reverse incrementlal backup is realized by using [rdiff-backup](http://www.nongnu.org/rdiff-backup/) on a directory that contains the dumpfile.
+
+Errors (output to `stderr`) trigger emails to the admins (standard behaviour) and normal operation is logged to `/var/log/user.log throug `logger`.
